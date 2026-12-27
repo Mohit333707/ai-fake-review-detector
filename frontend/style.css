@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #f4f6f8; margin: 0; padding: 24px; color: #222; }
+.card { max-width: 640px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+h1 { margin: 0 0 8px; font-size: 26px; }
+.sub { color: #555; margin-top: 0; }
+textarea { width: 100%; padding: 12px; font-size: 15px; border: 1px solid #ccc; border-radius: 8px; resize: vertical; }
+.row { display: flex; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
+button { padding: 10px 16px; border: none; border-radius: 8px; background: #0984e3; color: #fff; font-size: 15px; cursor: pointer; }
+button.ghost { background: #dfe6e9; color: #222; }
+.hidden { display: none; }
+.bar { height: 12px; background: #eee; border-radius: 6px; overflow: hidden; margin: 8px 0; }
+#fill { height: 100%; width: 0; transition: width .4s; }
+.fake { color: #d63031; font-weight: bold; font-size: 20px; }
+.genuine { color: #00b894; font-weight: bold; font-size: 20px; }
+.muted { color: #777; font-size: 13px; }
