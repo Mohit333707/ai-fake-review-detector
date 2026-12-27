@@ -1,0 +1,1 @@
+{"fake_example":"Best product ever!!! Amazing amazing amazing, must buy now, five stars, best purchase of my life!","genuine_example":"Battery lasted about six hours of video calls, which is less than the advertised eight, but the screen is bright and clear.","try_it":"POST /predict with {\"text\": \"<your review>\"}"}
