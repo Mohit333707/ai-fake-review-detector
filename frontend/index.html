@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Fake Review Detector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>AI Fake Review Detector</h1>
+  <p class="sub">Paste a product review. The model (TF-IDF + Logistic Regression) tells you if it looks fake or genuine, and how sure it is.</p>
+  <textarea id="review" rows="5" placeholder="Paste a product review here... e.g. Best product ever!!! Amazing amazing, must buy now!"></textarea>
+  <div class="row">
+    <button id="check">Check review</button>
+    <button id="tryFake" class="ghost">Try a fake one</button>
+    <button id="tryReal" class="ghost">Try a genuine one</button>
+  </div>
+  <div id="result" class="hidden">
+    <p id="verdict"></p>
+    <div class="bar"><div id="fill"></div></div>
+    <p id="detail"></p>
+  </div>
+  <p id="info" class="muted"></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
